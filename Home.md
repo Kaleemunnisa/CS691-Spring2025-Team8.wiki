@@ -37,3 +37,73 @@ By integrating High-Utility Itemset Mining (HUIM) with multiple thresholds, we h
     </td>
   </tr>
 </table>
+
+# Languages and Tools
+<table>
+  <tr>
+    <th colspan="2">Frontend</th>
+    <th colspan="2">Backend</th>
+    <th colspan="3">Data Processing and Analysis</th>
+    <th colspan="2">Machine Learning Models</th>
+    <th colspan="2">Databases</th>
+    <th colspan="3">Visualization</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/ac093fac-4437-48d6-8d10-771b32abba00" width="50">
+      <br><b>React</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/c56c4956-b1b0-433b-b22f-74cc11a87497" width="50">
+      <br><b>Tailwind CSS</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/dcc61824-b54d-45b7-8ade-16f4740fd087" width="50">
+      <br><b>Python</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/6bebc8cb-aa71-4878-b5c8-d8dff98750a7" width="50">
+      <br><b>Flask</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/3c0db7c5-2cab-4495-953c-50849981869d" width="50">
+      <br><b>Pandas</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/d4788866-a050-4eca-a0ab-5c99f3b0a476" width="50">
+      <br><b>Numpy</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/698deea4-ed6a-4422-8562-f26fb58b4b4b" width="50">
+      <br><b>Scikit-learn</b>
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/PyFIM-%23000000.svg?style=flat&logo=python&logoColor=white" width="80">
+      <br><b>PyFim</b>
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/HUI%20Miner-%23000000.svg?style=flat&logo=python&logoColor=white" width="80">
+      <br><b>HUIMiner</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/889b75bb-882e-4d05-ab45-267d3c4344d0" width="80">
+      <br><b>MySQL</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/5539c17f-3bc6-46be-89d7-04f6ec2fe19f" width="80">
+      <br><b>Firebase</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/802d7c59-d596-40e8-bfd4-49fe4f0b5946" width="50">
+      <br><b>Matplotlib</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/9a322397-d49c-4033-abaa-e65ad1d3ade0" width="50">
+      <br><b>Seaborn</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/08aafd0c-fff3-4b1f-a2eb-183f32d64642" width="50">
+      <br><b>Plotly</b>
+    </td>
+  </tr>
+</table>
