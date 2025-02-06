@@ -2,7 +2,7 @@
 
 This project aims to enhance e-commerce product recommendation systems by utilizing high utility itemset mining (HUIM) with varying utility thresholds. Unlike traditional methods, this system will consider multiple factors like customer preferences, purchase history, item popularity, and price sensitivity to generate personalized product recommendations. The goal is to offer a more tailored shopping experience, where customers receive suggestions based on a deeper understanding of their shopping behavior. Additionally, the system will feature an intuitive interface, allowing users to interact with and view their personalized recommendations seamlessly.
 
-# Hypothesis:
+# Hypothesis
 By integrating High-Utility Itemset Mining (HUIM) with multiple thresholds, we hypothesize that:
 
 1. Personalized recommendations will improve user experience and increase purchase rates.
