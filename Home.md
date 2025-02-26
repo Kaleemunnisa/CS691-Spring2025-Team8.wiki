@@ -116,7 +116,7 @@ This project aims to enhance e-commerce product recommendation systems by utiliz
 [View Sprint 2 Burndown Chart](#)
 
 ## Sprint 2 Completed Tasks
-[View Completed Tasks](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/tree/main/DOCS/Completed%20Tasks)
+[View Completed Tasks](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/blob/main/DOCS/Completed%20Tasks/Sprint%202_CompletedTasks.pdf)
 
 ---
 # User Stories and Acceptance Criteria Sprint-wise
