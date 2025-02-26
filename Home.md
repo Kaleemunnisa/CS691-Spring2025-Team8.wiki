@@ -104,10 +104,10 @@ This project aims to enhance e-commerce product recommendation systems by utiliz
 # CS691 Spring 2025 Sprint Deliverables
 
 ## Sprint 2 Front-End Source Code
-[View Front-End Source Code](#)
+[View Front-End Source Code](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/tree/main/frontend)
 
 ## Sprint 2 Back-End Source Code
-[View Back-End Source Code](#)
+[View Back-End Source Code](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/tree/main/backend)
 
 ---
 
@@ -120,32 +120,15 @@ This project aims to enhance e-commerce product recommendation systems by utiliz
 [View Completed Tasks](#)
 
 ---
-
-# Sprint Planning Videos
-
-## Sprint 2 Sprint Planning Video
-[Click here to download mp4 file](#)
-
----
-
-# Sprint 2 Retrospective
-
-## Watch Sprint 2 Retrospective
-[Click here to download mp4 File](#)
-
----
-
 # User Stories and Acceptance Criteria Sprint-wise
 
 ## Sprint 2 User Stories and Acceptance Criteria
-[View User Stories and Acceptance Criteria Spreadsheet as PDF](#)  
-[Download User Stories as Excel Workbook](#)
+[View User Stories and Acceptance Criteria as PDF](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/blob/main/DOCS/AcceptanceCriteria/Sprint%202_Acceptance%20Criteria.pdf)  
 
 ---
 
 # Application Test Cases for Sprint 2
 
 ## Sprint 2 Application Test Cases
-[View Test Cases as PDF](#)  
-[Download Test Cases as Excel Workbook](#)
+[View Test Cases as PDF](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/blob/main/DOCS/Test%20Cases/Sprint%202_TestCases.pdf)  
 
