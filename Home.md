@@ -9,7 +9,6 @@ This project aims to enhance e-commerce product recommendation systems by utiliz
     <td align="center">
       <img src="https://github.com/user-attachments/assets/6550a184-f9c5-4a28-a2d7-1c72fd9edcb3" width="300"><br>
       <b>Naga Sahithya Nagisetty</b><br>
-      <i> Team Lead </i> <br>
       <i>Backend Development, Data Analysis</i>
     </td>
     <td align="center">
