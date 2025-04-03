@@ -135,3 +135,34 @@ This project aims to enhance e-commerce product recommendation systems by utiliz
 ## Sprint 2 Application Test Cases
 [View Test Cases as PDF](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/blob/main/DOCS/Test%20Cases/Sprint%202_TestCases.pdf)  
 
+## Sprint 2 Front-End Source Code
+[View Front-End Source Code](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/tree/main/frontend)
+
+## Sprint 2 Back-End Source Code
+[View Back-End Source Code](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/tree/main/backend)
+
+---
+
+## Sprint 3 Burndown Chart
+[View Sprint 2 Burndown Chart](#)
+
+## Sprint 3 Completed Tasks
+[View Completed Tasks](DOCS/Sprint 3 Progress.xlsx)
+
+---
+# User Stories and Acceptance Criteria Sprint-wise
+
+## Sprint 3 User Stories and Acceptance Criteria
+[View User Stories and Acceptance Criteria as PDF](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/blob/main/DOCS/AcceptanceCriteria/Sprint%202_Acceptance%20Criteria.pdf)  
+
+---
+
+---
+
+## Sprint 4 Burndown Chart
+[View Sprint 2 Burndown Chart](#)
+
+## Sprint 4 Completed Tasks
+[View Completed Tasks](DOCS/Sprint 4 Progress.xlsx)
+
+---
