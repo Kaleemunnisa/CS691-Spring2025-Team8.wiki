@@ -106,10 +106,10 @@ This project aims to enhance e-commerce product recommendation systems by utiliz
 # CS691 Spring 2025 Sprint Deliverables
 
 
-## Sprint 2 Front-End Source Code
+## Sprint Front-End Source Code
 [View Front-End Source Code](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/tree/main/frontend)
 
-## Sprint 2 Back-End Source Code
+## Sprint Back-End Source Code
 [View Back-End Source Code](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/tree/main/backend)
 
 ---
