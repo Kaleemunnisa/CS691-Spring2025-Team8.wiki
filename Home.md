@@ -117,8 +117,7 @@ This project aims to enhance e-commerce product recommendation systems by utiliz
 # Sprint Completed Tasks
 
 ## Sprint 2 Completed Tasks
-[View Completed Tasks](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/blob/main/DOCS/Completed%20Tasks/Sprint%202_CompletedTasks.pdf)
-
+[View Completed Tasks](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/blob/main/DOCS/Sprint2_Completed%20Tasks.pdf)
 ---
 
 ## Sprint 3 Completed Tasks
