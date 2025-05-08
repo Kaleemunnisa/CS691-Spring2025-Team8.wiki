@@ -14,12 +14,32 @@ PaceCart addresses this gap by implementing High Utility Sequential Pattern Mini
 
 ## 👩‍💻 Team Members
 
-| Member | Role |
-|--------|------|
-| **Naga Sahithya Nagisetty** | Backend Development, Recommendation Engine |
-| **Keerthi Yetukuri** | Frontend Development, UI/UX |
-| **Meghana Kilaru** | Model Design, Evaluation |
-| **Saketh Gogineni** | Testing, Debugging, Deployment |
+## 👩‍💻 Team Members
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/6550a184-f9c5-4a28-a2d7-1c72fd9edcb3" width="150"/><br>
+      <b>Naga Sahithya Nagisetty</b><br>
+      <i>Backend Development, Recommendation Engine</i>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/948dde11-77e6-4bbd-a086-ccdc81473fb9" width="150"/><br>
+      <b>Keerthi Yetukuri</b><br>
+      <i>Frontend Development, UI/UX</i>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/d5051d31-92d7-417f-9d6e-9138da11a6d4" width="150"/><br>
+      <b>Meghana Kilaru</b><br>
+      <i>Model Design, Evaluation</i>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/8f9f0445-7355-4136-ace7-c895d3532bb3" width="150"/><br>
+      <b>Saketh Gogineni</b><br>
+      <i>Testing, Debugging, Deployment</i>
+    </td>
+  </tr>
+</table>
 
 ---
 
