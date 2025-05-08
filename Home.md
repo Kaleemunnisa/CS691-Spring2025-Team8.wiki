@@ -1,136 +1,62 @@
-# **Project Description**
+# 🛒 PaceCart: Advancing Grocery E-Commerce with Sequential Pattern Mining and Deep Learning
 
-This project aims to enhance e-commerce product recommendation systems by utilizing high utility itemset mining (HUIM) with varying utility thresholds. Unlike traditional methods, this system will consider multiple factors like customer preferences, purchase history, item popularity, and price sensitivity to generate personalized product recommendations. The goal is to offer a more tailored shopping experience, where customers receive suggestions based on a deeper understanding of their shopping behavior. Additionally, the system will feature an intuitive interface, allowing users to interact with and view their personalized recommendations seamlessly.
-
-# Team Members
-
-<table>
-  <tr>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/6550a184-f9c5-4a28-a2d7-1c72fd9edcb3" width="300"><br>
-      <b>Naga Sahithya Nagisetty</b><br>
-      <i>Backend Development, Data Analysis</i>
-    </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/948dde11-77e6-4bbd-a086-ccdc81473fb9" width="300"><br>
-      <b>Keerthi Yetukuri</b><br>
-      <i>Frontend Development, UI Design</i>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/d5051d31-92d7-417f-9d6e-9138da11a6d4" width="300"><br>
-      <b>Meghana Kilaru</b><br>
-      <i>Model Building, Testing</i>
-    </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/8f9f0445-7355-4136-ace7-c895d3532bb3" width="300"><br>
-      <b>Saketh Gogineni</b><br>
-      <i>Testing & Quality Assurance</i>
-    </td>
-  </tr>
-</table>
-
-# Languages and Tools
-<table>
-  <tr>
-    <th colspan="2">Frontend</th>
-    <th colspan="2">Backend</th>
-    <th colspan="3">Data Processing and Analysis</th>
-    <th colspan="2">Machine Learning Models</th>
-    <th colspan="2">Databases</th>
-    <th colspan="3">Visualization</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/ac093fac-4437-48d6-8d10-771b32abba00" width="50">
-      <br><b>React</b>
-    </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/c56c4956-b1b0-433b-b22f-74cc11a87497" width="50">
-      <br><b>Tailwind CSS</b>
-    </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/dcc61824-b54d-45b7-8ade-16f4740fd087" width="50">
-      <br><b>Python</b>
-    </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/6bebc8cb-aa71-4878-b5c8-d8dff98750a7" width="50">
-      <br><b>Flask</b>
-    </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/3c0db7c5-2cab-4495-953c-50849981869d" width="50">
-      <br><b>Pandas</b>
-    </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/d4788866-a050-4eca-a0ab-5c99f3b0a476" width="50">
-      <br><b>Numpy</b>
-    </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/698deea4-ed6a-4422-8562-f26fb58b4b4b" width="50">
-      <br><b>Scikit-learn</b>
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/PyFIM-%23000000.svg?style=flat&logo=python&logoColor=white" width="80">
-      <br><b>PyFim</b>
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/HUI%20Miner-%23000000.svg?style=flat&logo=python&logoColor=white" width="80">
-      <br><b>HUIMiner</b>
-    </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/889b75bb-882e-4d05-ab45-267d3c4344d0" width="80">
-      <br><b>MySQL</b>
-    </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/5539c17f-3bc6-46be-89d7-04f6ec2fe19f" width="80">
-      <br><b>Firebase</b>
-    </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/802d7c59-d596-40e8-bfd4-49fe4f0b5946" width="50">
-      <br><b>Matplotlib</b>
-    </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/9a322397-d49c-4033-abaa-e65ad1d3ade0" width="50">
-      <br><b>Seaborn</b>
-    </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/08aafd0c-fff3-4b1f-a2eb-183f32d64642" width="50">
-      <br><b>Plotly</b>
-    </td>
-  </tr>
-</table>
----
-
-
-# CS691 Spring 2025 Sprint Deliverables
-
-
-## Sprint Front-End Source Code
-[View Front-End Source Code](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/tree/main/frontend)
-
-## Sprint Back-End Source Code
-[View Back-End Source Code](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/tree/main/backend)
+> **CS 691 – Spring 2025 Capstone Project**
 
 ---
 
-# Sprint Completed Tasks
+## 📘 Problem Statement
 
-## Sprint 2 Completed Tasks
-[View Completed Tasks](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/blob/main/DOCS/Sprint2_Completed%20Tasks.pdf)
+Online grocery shoppers often face difficulty in discovering relevant products tailored to their preferences, purchase behavior, and budget. Traditional recommendation systems fail to account for nuanced user behavior such as sequential purchase patterns, click history, and utility-aware product preferences. This results in generic suggestions, poor user engagement, and missed opportunities for personalized marketing.
 
----
-
-
-## Sprint 3 Completed Tasks
-[View Completed Tasks](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/blob/main/DOCS/Sprint%203%20Progress.xlsx)
+PaceCart addresses this gap by implementing High Utility Sequential Pattern Mining (HUSPM) and deep learning to deliver hyper-personalized grocery recommendations. The system analyzes user behavior holistically, offering suggestions that reflect real needs, preferences, and trends—thus enhancing user satisfaction and driving better sales conversions. It is built to simplify product discovery and boost customer satisfaction through adaptive learning and data-driven personalization.
 
 ---
 
-## Sprint 4 Completed Tasks
-[View Completed Tasks](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/blob/main/DOCS/Sprint%204%20Progress.xlsx)
+## 👩‍💻 Team Members
+
+| Member | Role |
+|--------|------|
+| **Naga Sahithya Nagisetty** | Backend Development, Recommendation Engine |
+| **Keerthi Yetukuri** | Frontend Development, UI/UX |
+| **Meghana Kilaru** | Model Design, Evaluation |
+| **Saketh Gogineni** | Testing, Debugging, Deployment |
 
 ---
 
-## Sprint 5 Completed Tasks
-[View Completed Tasks](https://github.com/Kaleemunnisa/CS691-Spring2025-Team8/blob/main/DOCS/Sprint%205%20Progress.xlsx)
+## 🧰 Languages and Tools
+
+| Category         | Tools/Technologies                           |
+|------------------|----------------------------------------------|
+| Frontend         | HTML, CSS, Tailwind CSS, Jinja2              |
+| Backend          | Python, Flask                                |
+| Database         | MySQL                                        |
+| ML/AI Models     | TensorFlow, Pandas, NumPy                    |
+| Recommender Logic| HUSPM, Collaborative Filtering, Content-Based Filtering |
+| Design & UI      | Figma, Swiper.js, AJAX                       |
+| Visualization    | Matplotlib, Seaborn (for analytics dashboard) |
+
+---
+
+## 🧑‍🎯 Target Personas
+
+- **Regular Grocery Shoppers:** Looking for a smoother browsing and checkout experience.
+- **Price-Sensitive Users:** Interested in recommendations that match their budget.
+- **Health-Conscious Consumers:** Prefer to browse based on ingredients or nutrition.
+- **Bulk Buyers:** Frequently purchase items with patterns HUSPM can identify.
+
+---
+
+## 🌐 Live Features
+
+- Personalized homepage with trending, recently viewed, and recommended products.
+- Intelligent hybrid recommender engine combining HUSPM + AI + filtering.
+- Search, sort, and filter grocery items by category, rating, and price.
+- Cart management, order history, and product rating system.
+- Profile and wishlist support with flash messages.
+- Fully responsive UI in pastel theme with consistent navigation.
+
+---
+
+## 📃 License
+
+This project is under the [MIT License](LICENSE).
