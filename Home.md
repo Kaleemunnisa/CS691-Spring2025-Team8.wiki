@@ -14,8 +14,6 @@ PaceCart addresses this gap by implementing High Utility Sequential Pattern Mini
 
 ## 👩‍💻 Team Members
 
-## 👩‍💻 Team Members
-
 <table>
   <tr>
     <td align="center">
